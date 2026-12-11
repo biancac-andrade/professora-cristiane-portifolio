@@ -1,0 +1,161 @@
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes hero-photo-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translate3d(1.5rem, 1.25rem, 0);
+    filter: blur(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+    filter: blur(0);
+  }
+}
+
+@keyframes hero-photo-img-in {
+  from {
+    opacity: 0.7;
+    transform: scale(1.14);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-orb-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(4px, -8px) scale(1.04);
+  }
+}
+
+app-home {
+  .hero__photo {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: hero-float 6.5s ease-in-out 1.15s infinite;
+    }
+  }
+
+  .hero__photo-media {
+    transform-origin: 62% 42%;
+    animation: hero-photo-enter 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 95% 62% at 32% 108%, #fffcfdf2 0%, transparent 72%),
+        radial-gradient(ellipse 70% 90% at -5% 42%, #fdf0ecbf 0%, transparent 68%),
+        radial-gradient(ellipse 55% 45% at 92% 8%, #ebf6f78c 0%, transparent 70%);
+    }
+  }
+
+  .hero__photo-img {
+    transform-origin: center;
+    mask-image: radial-gradient(ellipse 118% 108% at 56% 48%, #000 68%, transparent 100%);
+    animation: hero-photo-img-in 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+  }
+
+  .hero__orb {
+    position: absolute;
+    z-index: 0;
+    border-radius: 50%;
+    filter: blur(18px);
+    pointer-events: none;
+    animation: hero-orb-drift 9s ease-in-out infinite;
+  }
+
+  .hero__orb--coral {
+    width: clamp(3.5rem, 12vw, 5.5rem);
+    aspect-ratio: 1;
+    left: 4%;
+    bottom: 18%;
+    background: #f8817b47;
+  }
+
+  .hero__orb--sky {
+    width: clamp(4rem, 14vw, 6.5rem);
+    aspect-ratio: 1;
+    right: 6%;
+    top: 10%;
+    background: #97ccce52;
+    animation-delay: -2.5s;
+  }
+
+  .hero__spark {
+    position: absolute;
+    z-index: 0;
+    width: 0.65rem;
+    aspect-ratio: 1;
+    border-radius: 40% 60% 55% 45%;
+    filter: blur(0.5px);
+    opacity: 0.45;
+    pointer-events: none;
+    animation: hero-float 7s ease-in-out infinite;
+  }
+
+  .hero__spark--one {
+    left: 16%;
+    top: 22%;
+    background: #f8817b;
+    transform: rotate(18deg);
+  }
+
+  .hero__spark--two {
+    right: 20%;
+    bottom: 28%;
+    width: 0.5rem;
+    background: #97ccce;
+    animation-delay: -3s;
+  }
+
+  @media (min-width: 768px) {
+    .hero__photo-media::after {
+      background:
+        radial-gradient(ellipse 100% 58% at 38% 112%, #fffcfde6 0%, transparent 70%),
+        radial-gradient(ellipse 68% 95% at -2% 46%, #fdf0eca6 0%, transparent 66%),
+        radial-gradient(ellipse 48% 50% at 98% 12%, #ebf6f773 0%, transparent 68%);
+    }
+
+    .hero__photo-img {
+      object-position: 46% 8%;
+      mask-image: radial-gradient(ellipse 112% 104% at 54% 46%, #000 70%, transparent 100%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero__photo,
+    .hero__photo-media,
+    .hero__photo-img,
+    .hero__orb,
+    .hero__spark {
+      animation: none;
+      filter: none;
+    }
+
+    .hero__photo-media,
+    .hero__photo-img {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
