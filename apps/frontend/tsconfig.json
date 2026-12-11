@@ -1,0 +1,44 @@
+{
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.spec.json" }
+  ],
+  "compilerOptions": {
+    "paths": {
+      "@app/*": ["./src/app/*"]
+    },
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "moduleResolution": "bundler",
+    "importHelpers": true,
+    "resolveJsonModule": true,
+    "target": "ES2022",
+    "module": "ES2022"
+  },
+  "exclude": [
+    "src/app/core/data-access/sanity/content.mapper.ts",
+    "src/app/core/data-access/sanity/content.service.ts",
+    "src/app/core/data-access/sanity/sanity.client.ts",
+    "src/app/core/data-access/sanity/sanity-image.ts",
+    "src/app/core/data-access/sanity/sanity.models.ts",
+    "src/app/core/data-access/sanity/sanity.queries.ts",
+    "src/app/core/data-access/sanity/content.mapper.spec.ts",
+    "src/app/core/data-access/sanity/content.service.spec.ts",
+    "src/app/core/data-access/sanity/sanity.client.spec.ts"
+  ],
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  }
+}

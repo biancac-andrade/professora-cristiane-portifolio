@@ -1,0 +1,91 @@
+:root {
+  --palette-pink: #f28db2;
+  --palette-teal: #60bfbf;
+  --palette-green: #9aa644;
+  --palette-gold: #f2ae2e;
+  --palette-coral: #f25c5c;
+
+  --color-fresh-paper: #fffcfd;
+  --color-blush: color-mix(in srgb, var(--palette-pink) 14%, white);
+  --color-cream: color-mix(in srgb, var(--palette-gold) 16%, white);
+
+  --color-teachers-pen: var(--palette-coral);
+  --color-teachers-pen-hover: #e04e4e;
+  --color-marigold: var(--palette-gold);
+  --color-pencil-yellow: var(--palette-gold);
+  --color-tangerine: var(--palette-gold);
+  --color-tangerine-deep: #c8860f;
+  --color-cafeteria-tray: var(--palette-teal);
+  --color-locker-door: #4ab3b3;
+  --color-locker-teal: #3a8585;
+  --color-avocado: var(--palette-green);
+  --color-sage: var(--palette-green);
+  --color-eraser-pink: var(--palette-pink);
+  --color-bubblegum: var(--palette-pink);
+
+  --logo-letter-c: var(--palette-coral);
+  --logo-letter-r: var(--palette-gold);
+  --logo-letter-i1: var(--palette-green);
+  --logo-letter-s: var(--palette-teal);
+  --logo-letter-t: #4ab3b3;
+  --logo-letter-i2: #7f9a38;
+  --logo-letter-a: var(--palette-pink);
+  --logo-letter-n: var(--palette-pink);
+  --logo-letter-e: var(--palette-coral);
+  --logo-professora: #3a8585;
+
+  --color-text-primary: #2f3d3d;
+  --color-text-secondary: #4a5858;
+  --color-text-muted: #6b7777;
+  --color-text-on-accent: #fffcfd;
+
+  --color-surface: #ffffff;
+  --color-border: color-mix(in srgb, var(--palette-teal) 28%, transparent);
+  --color-border-strong: color-mix(in srgb, var(--palette-teal) 45%, transparent);
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 8px 24px rgba(47, 61, 61, 0.08);
+  --shadow-card: 0 12px 32px color-mix(in srgb, var(--palette-teal) 22%, transparent);
+  --shadow-lift: 0 16px 40px color-mix(in srgb, var(--palette-coral) 28%, transparent);
+
+  --header-logo-height: 2.1rem;
+  --header-bar-padding: 0.25rem;
+  --header-touch-target: 2.35rem;
+  --header-height: calc(var(--header-logo-height) + (var(--header-bar-padding) * 2));
+  --header-height-mobile: max(
+    calc(var(--header-logo-height) + (var(--header-bar-padding) * 2)),
+    calc(var(--header-touch-target) + (var(--header-bar-padding) * 2))
+  );
+  --footer-height: 3rem;
+  --content-max-width: 72rem;
+  --section-padding-y: clamp(3rem, 6vw, 5rem);
+  --section-padding-x: clamp(1rem, 4vw, 2rem);
+
+  --font-display: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.35rem;
+  --font-size-2xl: clamp(1.75rem, 3vw, 2.25rem);
+  --font-size-3xl: clamp(2rem, 4vw, 2.75rem);
+  --font-size-hero: clamp(2.25rem, 5vw, 3.25rem);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 280ms;
+}
+
+$breakpoints: (
+  sm: 640px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1280px,
+);

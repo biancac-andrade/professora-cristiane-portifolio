@@ -1,0 +1,8 @@
+/dist
+/tmp
+/out-tsc
+/.angular/cache
+.sass-cache/
+coverage/
+.eslintcache
+.env
