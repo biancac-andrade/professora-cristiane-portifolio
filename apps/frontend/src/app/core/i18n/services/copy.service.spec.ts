@@ -37,7 +37,7 @@ describe('CopyService', () => {
   });
 
   it('interpolates params', () => {
-    expect(service.t('footer.rights', { year: '2026' })).toContain('2026');
+    expect(service.t('classes.downloadNamed', { name: 'PDF' })).toContain('PDF');
   });
 
   it('falls back to path when key is missing', () => {

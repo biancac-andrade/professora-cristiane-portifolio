@@ -11,6 +11,13 @@ describe('sanity.client', () => {
     setSanityClientFactoryOverride(undefined);
   });
 
+  it('uses environment project id when override is unset', () => {
+    setSanityProjectIdOverride(undefined);
+    expect(isSanityConfigured()).toBeTrue();
+    const client = createSanityClient();
+    expect(typeof client.fetch).toBe('function');
+  });
+
   it('detects configured project id', () => {
     setSanityProjectIdOverride('abc123');
     expect(isSanityConfigured()).toBeTrue();

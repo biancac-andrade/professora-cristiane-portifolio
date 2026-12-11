@@ -7,6 +7,7 @@ import { AulasComponent } from './aulas.component';
 
 describe('AulasComponent', () => {
   beforeEach(async () => {
+    localStorage.removeItem('portifolio-locale');
     await TestBed.configureTestingModule({
       imports: [AulasComponent],
       providers: [{ provide: ContentService, useValue: createContentServiceMock() }],
