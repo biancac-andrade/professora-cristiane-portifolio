@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "about": "Sobre mim",
+    "projects": "Projetos com Crianças",
+    "classes": "VideosAulas"
+  },
+  "lang": {
+    "switch": "Idioma",
+    "pt": "PT",
+    "en": "EN"
+  },
+  "home": {
+    "logoAlt": "Professora Cristiane Soares",
+    "photoAlt": "Foto da professora Cristiane Soares",
+    "ctaProjects": "Ver Projetos",
+    "ctaAbout": "Sobre mim"
+  },
+  "about": {
+    "pageTitle": "Sobre mim & metodologia",
+    "subtitle": "Prática pedagógica com intenção",
+    "formationTitle": "Formação & experiências",
+    "formationLead": "Graduação, especializações, certificações e vivências em coordenação pedagógica e sala de aula."
+  },
+  "projects": {
+    "pageTitle": "Projetos com Crianças",
+    "intro": "Relatos de experiências alinhados à BNCC, com materiais, faixa etária e resultados observados.",
+    "viewFull": "Ver relato completo",
+    "loading": "Carregando relato…",
+    "back": "← Voltar aos projetos",
+    "bncc": "Objetivos (BNCC)",
+    "materials": "Materiais",
+    "outcomes": "Resultados",
+    "gallery": "Registro em imagens",
+    "notFoundTitle": "Projeto não encontrado",
+    "notFoundBody": "Este relato não existe ou foi movido.",
+    "notFoundCta": "Ver todos os projetos"
+  },
+  "classes": {
+    "pageTitle": "VideosAulas",
+    "intro": "Aulas gravadas para apoiar sua preparação em processos seletivos, com materiais de apoio para download e tópicos comentados.",
+    "watch": "Assistir",
+    "downloadNamed": "Baixar {{name}}",
+    "downloadMaterial": "Baixar material",
+    "topics": "Tópicos abordados",
+    "close": "Fechar",
+    "minutes": "min"
+  },
+  "footer": {
+    "rights": "© {{year}} Professora Cristiane Soares. Todos os direitos reservados."
+  },
+  "category": {
+    "educacao-infantil": "Educação Infantil",
+    "alfabetizacao": "Alfabetização",
+    "artes-ludicidade": "Artes & Ludicidade",
+    "ciencias": "Ciências"
+  },
+  "discipline": {
+    "didatica": "Didática",
+    "legislacao": "Legislação Educacional",
+    "plano-de-aula": "Plano de Aula",
+    "lingua-portuguesa": "Língua Portuguesa"
+  },
+  "a11y": {
+    "openMenu": "Abrir menu",
+    "mainNav": "Navegação principal"
+  }
+}

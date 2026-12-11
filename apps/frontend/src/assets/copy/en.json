@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "about": "About me",
+    "projects": "Projects with Children",
+    "classes": "Video lessons"
+  },
+  "lang": {
+    "switch": "Language",
+    "pt": "PT",
+    "en": "EN"
+  },
+  "home": {
+    "logoAlt": "Teacher Cristiane Soares",
+    "photoAlt": "Photo of teacher Cristiane Soares",
+    "ctaProjects": "View projects",
+    "ctaAbout": "About me"
+  },
+  "about": {
+    "pageTitle": "About me & methodology",
+    "subtitle": "Purposeful teaching practice",
+    "formationTitle": "Education & experience",
+    "formationLead": "Undergraduate degree, specializations, certifications, and experience in pedagogical coordination and classroom teaching."
+  },
+  "projects": {
+    "pageTitle": "Projects with Children",
+    "intro": "Experience reports aligned with BNCC standards, including materials, age range, and observed outcomes.",
+    "viewFull": "Read full story",
+    "loading": "Loading project…",
+    "back": "← Back to projects",
+    "bncc": "Learning goals (BNCC)",
+    "materials": "Materials",
+    "outcomes": "Outcomes",
+    "gallery": "Photo gallery",
+    "notFoundTitle": "Project not found",
+    "notFoundBody": "This story does not exist or has been moved.",
+    "notFoundCta": "View all projects"
+  },
+  "classes": {
+    "pageTitle": "Video lessons",
+    "intro": "Recorded lessons to support your preparation for public exams, with downloadable support materials and covered topics.",
+    "watch": "Watch",
+    "downloadNamed": "Download {{name}}",
+    "downloadMaterial": "Download material",
+    "topics": "Topics covered",
+    "close": "Close",
+    "minutes": "min"
+  },
+  "footer": {
+    "rights": "© {{year}} Teacher Cristiane Soares. All rights reserved."
+  },
+  "category": {
+    "educacao-infantil": "Early childhood education",
+    "alfabetizacao": "Literacy",
+    "artes-ludicidade": "Arts & play",
+    "ciencias": "Science"
+  },
+  "discipline": {
+    "didatica": "Didactics",
+    "legislacao": "Education policy",
+    "plano-de-aula": "Lesson planning",
+    "lingua-portuguesa": "Portuguese language"
+  },
+  "a11y": {
+    "openMenu": "Open menu",
+    "mainNav": "Main navigation"
+  }
+}
