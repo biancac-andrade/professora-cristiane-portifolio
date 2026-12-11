@@ -1,0 +1,24 @@
+<app-page-intro [title]="'projects.pageTitle' | copy" titleSize="eyebrow">
+  <p>{{ 'projects.intro' | copy }}</p>
+</app-page-intro>
+
+<section class="section section--alt">
+  <div class="container project-grid">
+    @for (project of projects(); track project.id) {
+      <article class="project-card">
+        <img [src]="project.imageUrl" [alt]="project.title" loading="lazy" />
+        <div class="project-card__body">
+          <div class="project-card__meta">
+            <span class="tag">{{ categoryLabel(project.category) }}</span>
+            <span class="tag tag--age">{{ project.ageRange }}</span>
+          </div>
+          <h2>{{ project.title }}</h2>
+          <p>{{ project.summary }}</p>
+          <a class="btn btn--secondary" [routerLink]="['/projetos', project.slug]">
+            {{ 'projects.viewFull' | copy }}
+          </a>
+        </div>
+      </article>
+    }
+  </div>
+</section>

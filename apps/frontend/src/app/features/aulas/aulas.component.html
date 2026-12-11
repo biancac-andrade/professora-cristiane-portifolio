@@ -1,0 +1,84 @@
+<app-page-intro [title]="'classes.pageTitle' | copy" titleSize="eyebrow">
+  <p>{{ 'classes.intro' | copy }}</p>
+</app-page-intro>
+
+<section class="section section--alt">
+  <div class="container class-grid">
+    @for (recordedClass of classes(); track recordedClass.id) {
+      <article class="class-card">
+        <button type="button" class="class-card__thumb" (click)="openVideo(recordedClass)">
+          <img [src]="recordedClass.thumbnailUrl" [alt]="recordedClass.title" loading="lazy" />
+          <span class="class-card__play" aria-hidden="true">▶</span>
+        </button>
+        <div class="class-card__body">
+          <div class="class-card__meta">
+            <span class="tag">{{ disciplineLabel(recordedClass.discipline) }}</span>
+            <span class="tag tag--board">{{ recordedClass.examBoard }}</span>
+            <span class="tag tag--time"
+              >{{ recordedClass.durationMinutes }} {{ 'classes.minutes' | copy }}</span
+            >
+          </div>
+          <h2>{{ recordedClass.title }}</h2>
+          <p>{{ recordedClass.summary }}</p>
+          <div class="class-card__actions">
+            <button type="button" class="btn btn--primary" (click)="openVideo(recordedClass)">
+              {{ 'classes.watch' | copy }}
+            </button>
+            @if (hasMaterial(recordedClass)) {
+              <a
+                class="btn btn--outline"
+                [href]="recordedClass.supportMaterialUrl"
+                [attr.download]="recordedClass.supportMaterialFilename || null"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ materialActionLabel(recordedClass) }}
+              </a>
+            }
+          </div>
+        </div>
+      </article>
+    }
+  </div>
+</section>
+
+@if (activeClass(); as lesson) {
+  <div class="modal" role="dialog" aria-modal="true" [attr.aria-label]="lesson.title">
+    <button
+      type="button"
+      class="modal__backdrop"
+      (click)="closeVideo()"
+      [attr.aria-label]="'classes.close' | copy"
+    ></button>
+    <article class="modal__panel modal__panel--video">
+      <button type="button" class="modal__close" (click)="closeVideo()">×</button>
+      <h2>{{ lesson.title }}</h2>
+      <div class="video-wrap">
+        <iframe
+          [title]="lesson.title"
+          [src]="embedUrl(lesson.youtubeId)"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <p>{{ lesson.summary }}</p>
+      <h3>{{ 'classes.topics' | copy }}</h3>
+      <ul>
+        @for (topic of lesson.topics; track topic) {
+          <li>{{ topic }}</li>
+        }
+      </ul>
+      @if (hasMaterial(lesson)) {
+        <a
+          class="btn btn--secondary"
+          [href]="lesson.supportMaterialUrl"
+          [attr.download]="lesson.supportMaterialFilename || null"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ materialActionLabel(lesson) }}
+        </a>
+      }
+    </article>
+  </div>
+}

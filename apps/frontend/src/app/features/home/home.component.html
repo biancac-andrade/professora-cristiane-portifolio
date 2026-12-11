@@ -1,0 +1,25 @@
+<section class="hero section">
+  <div class="hero__inner container">
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <img
+          class="hero__logo"
+          src="/images/logo-professora-cristiane.png"
+          width="939"
+          height="316"
+          [attr.alt]="'home.logoAlt' | copy"
+        />
+      </h1>
+
+      <p class="hero__role">{{ profile().tagline }}</p>
+      <p class="hero__lead">{{ profile().philosophy }}</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" routerLink="/projetos">{{ 'home.ctaProjects' | copy }}</a>
+        <a class="btn btn--outline" routerLink="/sobre">{{ 'home.ctaAbout' | copy }}</a>
+      </div>
+    </div>
+    <figure class="hero__photo">
+      <img [src]="profile().photoUrl" [attr.alt]="'home.photoAlt' | copy" loading="eager" />
+    </figure>
+  </div>
+</section>

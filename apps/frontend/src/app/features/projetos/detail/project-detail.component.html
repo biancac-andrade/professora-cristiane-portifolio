@@ -1,0 +1,79 @@
+@if (project() === undefined) {
+  <section class="section section--alt">
+    <div class="container project-detail__not-found">
+      <p>{{ 'projects.loading' | copy }}</p>
+    </div>
+  </section>
+} @else if (project()) {
+  <section class="section section--alt project-detail">
+    <div class="container project-detail__inner">
+      <a class="project-detail__back" routerLink="/projetos">{{ 'projects.back' | copy }}</a>
+
+      <header class="project-detail__header">
+        <div class="project-detail__meta">
+          <span class="tag">{{ categoryLabel(project()!.category) }}</span>
+          <span class="tag tag--age">{{ project()!.ageRange }}</span>
+        </div>
+        <h1 class="project-detail__title">{{ project()!.title }}</h1>
+        <p class="project-detail__summary">{{ project()!.summary }}</p>
+      </header>
+
+      <img
+        class="project-detail__hero"
+        [src]="project()!.imageUrl"
+        [alt]="project()!.title"
+        loading="eager"
+      />
+
+      <div class="project-detail__content">
+        <p class="project-detail__narrative">{{ project()!.fullNarrative }}</p>
+
+        <section class="project-detail__block" aria-labelledby="bncc-heading">
+          <h2 id="bncc-heading">{{ 'projects.bncc' | copy }}</h2>
+          <ul>
+            @for (obj of project()!.bnccObjectives; track obj) {
+              <li>{{ obj }}</li>
+            }
+          </ul>
+        </section>
+
+        <section class="project-detail__block" aria-labelledby="materials-heading">
+          <h2 id="materials-heading">{{ 'projects.materials' | copy }}</h2>
+          <ul class="inline-list">
+            @for (material of project()!.materials; track material) {
+              <li>{{ material }}</li>
+            }
+          </ul>
+        </section>
+
+        <section class="project-detail__block" aria-labelledby="outcomes-heading">
+          <h2 id="outcomes-heading">{{ 'projects.outcomes' | copy }}</h2>
+          <ul>
+            @for (outcome of project()!.outcomes; track outcome) {
+              <li>{{ outcome }}</li>
+            }
+          </ul>
+        </section>
+
+        @if (project()!.gallery.length > 0) {
+          <section class="project-detail__block" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">{{ 'projects.gallery' | copy }}</h2>
+            <div class="project-detail__gallery">
+              @for (photo of project()!.gallery; track photo) {
+                <img [src]="photo" alt="" loading="lazy" />
+              }
+            </div>
+          </section>
+        }
+      </div>
+    </div>
+  </section>
+} @else {
+  <section class="section section--alt">
+    <div class="container project-detail__not-found">
+      <h1>{{ 'projects.notFoundTitle' | copy }}</h1>
+      <p>{{ 'projects.notFoundBody' | copy }}</p>
+      <a class="btn btn--primary" routerLink="/projetos">{{ 'projects.notFoundCta' | copy }}</a>
+    </div>
+  </section>
+}
