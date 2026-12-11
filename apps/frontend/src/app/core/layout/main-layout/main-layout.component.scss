@@ -8,6 +8,7 @@
 .layout__main {
   flex: 1;
   min-height: 0;
+  background: transparent;
   overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
@@ -16,5 +17,13 @@
 
   @media (min-width: 1024px) {
     padding-top: var(--header-height);
+  }
+
+  @media (min-width: 768px) {
+    &:has(app-home) {
+      overflow-y: hidden;
+      display: flex;
+      flex-direction: column;
+    }
   }
 }

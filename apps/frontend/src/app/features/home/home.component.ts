@@ -1,9 +1,7 @@
-import { Component, inject } from '@angular/core';
-import { toSignal } from '@angular/core/rxjs-interop';
+import { Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ContentService } from '@app/core/data-access/sanity/service/content.service';
-import { FALLBACK_TEACHER_PROFILE } from '@app/core/data-access/sanity/fallback/teacher-profile.fallback';
 import { CopyPipe } from '@app/core/i18n/pipes/copy.pipe';
+import { CopyService } from '@app/core/i18n/services/copy.service';
 
 @Component({
   selector: 'app-home',
@@ -13,9 +11,9 @@ import { CopyPipe } from '@app/core/i18n/pipes/copy.pipe';
   styleUrl: './home.component.scss',
 })
 export class HomeComponent {
-  private readonly content = inject(ContentService);
+  private readonly copy = inject(CopyService);
 
-  readonly profile = toSignal(this.content.getTeacherProfile(), {
-    initialValue: FALLBACK_TEACHER_PROFILE,
-  });
+  readonly heroRole = computed(() => this.copy.t('home.role'));
+
+  readonly heroLead = computed(() => this.copy.t('home.lead'));
 }

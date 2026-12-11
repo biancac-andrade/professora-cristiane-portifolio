@@ -1,4 +1,19 @@
 <section class="hero section">
+  <svg class="hero__defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <clipPath id="hero-photo-wave" clipPathUnits="objectBoundingBox">
+        <path
+          d="M 0.18 0.02 C 0.08 0.1 0.22 0.2 0.12 0.32 C 0.05 0.43 0.21 0.53 0.1 0.64 C 0.04 0.74 0.17 0.83 0.09 0.9 C 0.06 0.95 0.13 0.99 0.22 0.97 C 0.44 0.93 0.66 0.98 0.84 0.94 C 0.95 0.91 0.99 0.83 0.98 0.7 C 0.97 0.52 0.98 0.26 0.96 0.11 C 0.93 0.03 0.82 0 0.64 0.01 C 0.44 0.01 0.26 0.01 0.18 0.02 Z"
+        />
+      </clipPath>
+      <clipPath id="hero-photo-wave-mobile" clipPathUnits="objectBoundingBox">
+        <path
+          d="M 0.12 0.02 C 0.05 0.22 0.15 0.42 0.08 0.6 C 0.04 0.74 0.14 0.86 0.07 0.93 C 0.05 0.97 0.11 0.99 0.18 0.97 C 0.42 0.92 0.68 0.98 0.88 0.93 C 0.97 0.88 0.99 0.78 0.98 0.62 C 0.97 0.38 0.98 0.14 0.94 0.04 C 0.88 0 0.72 0.01 0.12 0.02 Z"
+        />
+      </clipPath>
+    </defs>
+  </svg>
+
   <div class="hero__inner container">
     <div class="hero__content">
       <h1 class="hero__title">
@@ -11,15 +26,32 @@
         />
       </h1>
 
-      <p class="hero__role">{{ profile().tagline }}</p>
-      <p class="hero__lead">{{ profile().philosophy }}</p>
+      <p class="hero__role">{{ heroRole() }}</p>
+      <p class="hero__lead">{{ heroLead() }}</p>
       <div class="hero__actions">
         <a class="btn btn--primary" routerLink="/projetos">{{ 'home.ctaProjects' | copy }}</a>
         <a class="btn btn--outline" routerLink="/sobre">{{ 'home.ctaAbout' | copy }}</a>
       </div>
     </div>
-    <figure class="hero__photo">
-      <img [src]="profile().photoUrl" [attr.alt]="'home.photoAlt' | copy" loading="eager" />
-    </figure>
+
+    <div class="hero__visual">
+      <span class="hero__orb hero__orb--coral"></span>
+      <span class="hero__orb hero__orb--sky"></span>
+      <span class="hero__spark hero__spark--one"></span>
+      <span class="hero__spark hero__spark--two"></span>
+      <figure class="hero__photo">
+        <div class="hero__photo-media">
+          <img
+            class="hero__photo-img"
+            src="/images/hero-professora-cristiane.jpg"
+            width="1024"
+            height="1024"
+            [attr.alt]="'home.photoAlt' | copy"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </div>
+      </figure>
+    </div>
   </div>
 </section>
