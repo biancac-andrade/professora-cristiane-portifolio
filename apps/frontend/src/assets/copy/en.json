@@ -2,7 +2,8 @@
   "nav": {
     "about": "About me",
     "projects": "Projects with Children",
-    "classes": "Video lessons"
+    "classes": "Video lessons",
+    "contact": "Contact"
   },
   "lang": {
     "switch": "Language",
@@ -13,11 +14,20 @@
     "logoAlt": "Teacher Cristiane Soares",
     "photoAlt": "Photo of teacher Cristiane Soares",
     "ctaProjects": "View projects",
-    "ctaAbout": "About me"
+    "ctaAbout": "About me",
+    "role": "Pedagogue and neuropsychopedagogue · Sumaré, SP – Brazil",
+    "lead": "A career built in Education, with experience in classroom teaching, school coordination, tutoring and lecturing, guidance for students and families, interdisciplinary activities, and pedagogical projects aligned with the Brazilian National Common Curriculum (BNCC). I focus on the quality of teaching and learning processes, human development, and diversity—with training in neuropsychopedagogy to understand each learner's behavioral profile and learning needs."
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "lead": "Email and LinkedIn — copy and use wherever you need.",
+    "emailLabel": "Email",
+    "linkedinLabel": "LinkedIn",
+    "copy": "Copy",
+    "copied": "Copied!"
   },
   "about": {
     "pageTitle": "About me & methodology",
-    "subtitle": "Purposeful teaching practice",
     "formationTitle": "Education & experience",
     "formationLead": "Undergraduate degree, specializations, certifications, and experience in pedagogical coordination and classroom teaching."
   },
@@ -46,7 +56,7 @@
     "minutes": "min"
   },
   "footer": {
-    "rights": "© {{year}} Teacher Cristiane Soares. All rights reserved."
+    "brand": "Teacher Cristiane"
   },
   "category": {
     "educacao-infantil": "Early childhood education",

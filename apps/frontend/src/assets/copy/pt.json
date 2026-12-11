@@ -2,7 +2,8 @@
   "nav": {
     "about": "Sobre mim",
     "projects": "Projetos com Crianças",
-    "classes": "VideosAulas"
+    "classes": "VideosAulas",
+    "contact": "Contato"
   },
   "lang": {
     "switch": "Idioma",
@@ -13,11 +14,20 @@
     "logoAlt": "Professora Cristiane Soares",
     "photoAlt": "Foto da professora Cristiane Soares",
     "ctaProjects": "Ver Projetos",
-    "ctaAbout": "Sobre mim"
+    "ctaAbout": "Sobre mim",
+    "role": "Pedagoga e neuropsicopedagoga · Sumaré, SP - Brasil",
+    "lead": "Carreira desenvolvida na área de Pedagogia, com experiência em regência de aulas, coordenação de ensino, monitoria e docência, orientação de alunos e famílias, atividades interdisciplinares e projetos pedagógicos alinhados à BNCC. Atuo com foco na qualidade dos processos de ensino e aprendizagem, no desenvolvimento humano e na diversidade — com formação em neuropsicopedagogia para compreender o lado comportamental e as necessidades de aprendizagem de cada pessoa."
+  },
+  "contact": {
+    "pageTitle": "Contato",
+    "lead": "E-mail e LinkedIn para copiar e usar onde preferir.",
+    "emailLabel": "E-mail",
+    "linkedinLabel": "LinkedIn",
+    "copy": "Copiar",
+    "copied": "Copiado!"
   },
   "about": {
     "pageTitle": "Sobre mim & metodologia",
-    "subtitle": "Prática pedagógica com intenção",
     "formationTitle": "Formação & experiências",
     "formationLead": "Graduação, especializações, certificações e vivências em coordenação pedagógica e sala de aula."
   },
@@ -46,7 +56,7 @@
     "minutes": "min"
   },
   "footer": {
-    "rights": "© {{year}} Professora Cristiane Soares. Todos os direitos reservados."
+    "brand": "Professora Cristiane"
   },
   "category": {
     "educacao-infantil": "Educação Infantil",

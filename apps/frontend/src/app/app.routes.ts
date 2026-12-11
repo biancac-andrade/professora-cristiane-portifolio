@@ -32,6 +32,11 @@ export const routes: Routes = [
         path: 'aulas',
         loadComponent: () => import('@app/features/aulas/aulas.component').then((m) => m.AulasComponent),
       },
+      {
+        path: 'contato',
+        loadComponent: () =>
+          import('@app/features/contato/contato.component').then((m) => m.ContatoComponent),
+      },
     ],
   },
   { path: '**', redirectTo: '' },

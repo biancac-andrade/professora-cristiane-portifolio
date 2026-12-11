@@ -1,0 +1,81 @@
+<app-page-intro [title]="'contact.pageTitle' | copy" titleSize="eyebrow" />
+
+<section class="section section--alt">
+  <div class="container contact">
+    <p class="contact__lead">{{ 'contact.lead' | copy }}</p>
+
+    <div class="contact__list">
+      <article class="contact__card">
+        <div class="contact__label-row">
+          <svg
+            class="contact__icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              fill="currentColor"
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+            />
+          </svg>
+          <h2 class="contact__label" id="contact-email-label">{{ 'contact.emailLabel' | copy }}</h2>
+        </div>
+        <div class="contact__row">
+          <input
+            class="contact__field"
+            type="text"
+            readonly
+            [value]="email"
+            aria-labelledby="contact-email-label"
+          />
+          <button
+            type="button"
+            class="btn btn--outline contact__copy"
+            (click)="copyToClipboard('email')"
+          >
+            {{ copiedField() === 'email' ? copiedLabel() : copyLabel() }}
+          </button>
+        </div>
+      </article>
+
+      <article class="contact__card">
+        <div class="contact__label-row">
+          <svg
+            class="contact__icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              fill="currentColor"
+              d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"
+            />
+          </svg>
+          <h2 class="contact__label" id="contact-linkedin-label">{{ 'contact.linkedinLabel' | copy }}</h2>
+        </div>
+        <div class="contact__row">
+          <input
+            class="contact__field"
+            type="text"
+            readonly
+            [value]="linkedinUrl"
+            aria-labelledby="contact-linkedin-label"
+          />
+          <button
+            type="button"
+            class="btn btn--outline contact__copy"
+            (click)="copyToClipboard('linkedin')"
+          >
+            {{ copiedField() === 'linkedin' ? copiedLabel() : copyLabel() }}
+          </button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
