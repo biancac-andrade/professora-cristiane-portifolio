@@ -1,0 +1,12 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  line-height: 0;
+}
+
+.brand__logo {
+  width: auto;
+  height: var(--header-logo-height);
+  object-fit: contain;
+}

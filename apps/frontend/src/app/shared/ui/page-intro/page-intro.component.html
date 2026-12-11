@@ -1,0 +1,17 @@
+<section class="page-intro section" [id]="anchorId() || null">
+  <div class="container page-intro__inner">
+    <h1
+      class="page-intro__title"
+      [class.page-intro__title--hero]="titleSize() === 'hero'"
+      [class.page-intro__title--eyebrow]="titleSize() === 'eyebrow'"
+    >
+      {{ title() }}
+    </h1>
+    <div class="page-intro__palette" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="page-intro__content">
+      <ng-content />
+    </div>
+  </div>
+</section>

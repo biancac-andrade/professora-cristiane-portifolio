@@ -1,0 +1,83 @@
+.page-intro {
+  background: color-mix(in srgb, var(--palette-pink) 42%, white);
+  border-bottom: 1px solid color-mix(in srgb, var(--palette-pink) 25%, transparent);
+}
+
+.page-intro__inner {
+  display: grid;
+  gap: 0;
+}
+
+.page-intro__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--palette-teal);
+
+  &--hero {
+    font-size: clamp(1.25rem, 3.2vw, 1.72rem);
+    letter-spacing: 0.12em;
+    line-height: 1.2;
+  }
+
+  &--eyebrow {
+    font-size: clamp(0.78rem, 1.8vw, 0.92rem);
+    letter-spacing: 0.16em;
+    line-height: 1.35;
+  }
+}
+
+.page-intro__palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+
+  span {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px color-mix(in srgb, var(--palette-teal) 18%, transparent);
+
+    &:nth-child(1) {
+      background: var(--palette-pink);
+    }
+    &:nth-child(2) {
+      background: var(--palette-teal);
+    }
+    &:nth-child(3) {
+      background: var(--palette-green);
+    }
+    &:nth-child(4) {
+      background: var(--palette-gold);
+    }
+    &:nth-child(5) {
+      background: var(--palette-coral);
+    }
+  }
+}
+
+.page-intro__content {
+  margin-top: 0.85rem;
+  display: grid;
+  gap: 1.15rem;
+
+  p {
+    margin: 0;
+    max-width: 62ch;
+  }
+}
+
+:host ::ng-deep .page-intro__subtitle,
+.page-intro__subtitle {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.28rem, 2.8vw, 1.62rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--color-locker-teal);
+  line-height: 1.28;
+  max-width: 24ch;
+}
