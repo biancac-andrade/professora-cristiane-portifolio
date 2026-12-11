@@ -42,14 +42,3 @@ export const CLASSES_QUERY = `*[_type == "recordedClass"] | order(title asc) {
   "supportMaterialFile": supportMaterial.asset->{ url, originalFilename, extension },
   thumbnail
 }`;
-
-export const TEACHER_PROFILE_QUERY = `*[_type == "teacherProfile"][0] {
-  name,
-  title,
-  tagline,
-  philosophy,
-  photo,
-  areas,
-  timeline,
-  social
-}`;

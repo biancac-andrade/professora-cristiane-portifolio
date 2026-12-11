@@ -1,12 +1,7 @@
-import type {
-  AgeRange,
-  PedagogicalProject,
-  RecordedClass,
-  TeacherProfile,
-} from '@portifolocris/shared';
+import type { AgeRange, PedagogicalProject, RecordedClass } from '@portifolocris/shared';
 
 import { sanityImageUrl } from '../image/sanity-image';
-import type { SanityClassDoc, SanityProfileDoc, SanityProjectDoc } from '../models/sanity.models';
+import type { SanityClassDoc, SanityProjectDoc } from '../models/sanity.models';
 
 const FALLBACK_PROJECT_IMAGE =
   'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80';
@@ -73,34 +68,5 @@ export function mapClass(doc: SanityClassDoc): RecordedClass {
     supportMaterialUrl: material.url,
     supportMaterialFilename: material.filename,
     thumbnailUrl,
-  };
-}
-
-export function mapProfile(doc: SanityProfileDoc): TeacherProfile {
-  const photoUrl =
-    sanityImageUrl(doc.photo, 800) ??
-    'https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=800&q=80';
-
-  return {
-    name: doc.name,
-    title: doc.title,
-    tagline: doc.tagline,
-    photoUrl,
-    philosophy: doc.philosophy,
-    areas:
-      doc.areas?.map((area) => ({
-        id: area.key,
-        icon: area.icon ?? '✦',
-        title: area.title,
-        description: area.description,
-      })) ?? [],
-    timeline: doc.timeline ?? [],
-    social: {
-      linkedin: doc.social?.linkedin ?? '',
-      email: doc.social?.email ?? '',
-      instagram: doc.social?.instagram,
-      youtube: doc.social?.youtube,
-      whatsapp: doc.social?.whatsapp,
-    },
   };
 }

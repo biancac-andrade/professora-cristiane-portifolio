@@ -2,13 +2,12 @@ import { TestBed } from '@angular/core/testing';
 
 import { FALLBACK_CLASSES } from '../fallback/classes.fallback';
 import { FALLBACK_PROJECTS } from '../fallback/projects.fallback';
-import { FALLBACK_TEACHER_PROFILE } from '../fallback/teacher-profile.fallback';
 import { ContentService } from './content.service';
 import {
   setSanityClientFactoryOverride,
   setSanityProjectIdOverride,
 } from '../client/sanity.client';
-import type { SanityClassDoc, SanityProfileDoc, SanityProjectDoc } from '../models/sanity.models';
+import type { SanityClassDoc, SanityProjectDoc } from '../models/sanity.models';
 
 describe('ContentService', () => {
   let fetchSpy: jasmine.Spy;
@@ -34,12 +33,9 @@ describe('ContentService', () => {
       expect(projects).toBe(FALLBACK_PROJECTS);
       service.listClasses().subscribe((classes) => {
         expect(classes).toBe(FALLBACK_CLASSES);
-        service.getTeacherProfile().subscribe((profile) => {
-          expect(profile).toBe(FALLBACK_TEACHER_PROFILE);
-          service.getProjectBySlug(null).subscribe((project) => {
-            expect(project).toBeNull();
-            done();
-          });
+        service.getProjectBySlug(null).subscribe((project) => {
+          expect(project).toBeNull();
+          done();
         });
       });
     });
@@ -124,37 +120,6 @@ describe('ContentService', () => {
           expect(fallback).toBe(FALLBACK_CLASSES);
           done();
         });
-      });
-    });
-
-    it('caches successful profile fetch', (done) => {
-      fetchSpy.and.returnValue(Promise.resolve({ name: 'CMS' } as SanityProfileDoc));
-      const service = injectFreshService();
-      service.getTeacherProfile().subscribe((profile) => {
-        expect(profile.name).toBe('CMS');
-        service.getTeacherProfile().subscribe((cached) => {
-          expect(cached.name).toBe('CMS');
-          expect(fetchSpy).toHaveBeenCalledTimes(1);
-          done();
-        });
-      });
-    });
-
-    it('falls back when profile document is null', (done) => {
-      fetchSpy.and.returnValue(Promise.resolve(null));
-      const service = injectFreshService();
-      service.getTeacherProfile().subscribe((profile) => {
-        expect(profile).toBe(FALLBACK_TEACHER_PROFILE);
-        done();
-      });
-    });
-
-    it('falls back when profile fetch errors', (done) => {
-      fetchSpy.and.returnValue(Promise.reject(new Error('fail')));
-      const service = injectFreshService();
-      service.getTeacherProfile().subscribe((profile) => {
-        expect(profile).toBe(FALLBACK_TEACHER_PROFILE);
-        done();
       });
     });
   });

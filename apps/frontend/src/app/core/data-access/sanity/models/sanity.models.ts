@@ -40,30 +40,3 @@ export type SanityClassDoc = {
   } | null;
   thumbnail?: SanityImage;
 };
-
-export type SanityProfileDoc = {
-  name: string;
-  title: string;
-  tagline: string;
-  philosophy: string;
-  photo?: SanityImage;
-  areas?: Array<{
-    key: string;
-    icon?: string;
-    title: string;
-    description: string;
-  }>;
-  timeline?: Array<{
-    year: string;
-    title: string;
-    institution: string;
-    description: string;
-  }>;
-  social?: {
-    linkedin?: string;
-    email: string;
-    instagram?: string;
-    youtube?: string;
-    whatsapp?: string;
-  };
-};

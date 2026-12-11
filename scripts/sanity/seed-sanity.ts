@@ -2,7 +2,6 @@ import { createClient } from '@sanity/client';
 
 import { FALLBACK_CLASSES } from '../../apps/frontend/src/app/core/data-access/sanity/fallback/classes.fallback';
 import { FALLBACK_PROJECTS } from '../../apps/frontend/src/app/core/data-access/sanity/fallback/projects.fallback';
-import { FALLBACK_TEACHER_PROFILE } from '../../apps/frontend/src/app/core/data-access/sanity/fallback/teacher-profile.fallback';
 
 const projectId = (process.env.SANITY_STUDIO_PROJECT_ID ?? process.env.SANITY_PROJECT_ID)?.trim();
 const dataset = (process.env.SANITY_STUDIO_DATASET ?? 'production').trim();

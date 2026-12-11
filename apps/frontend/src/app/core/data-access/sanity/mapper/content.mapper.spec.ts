@@ -1,6 +1,6 @@
 import { setSanityImageUrlOverride } from '../image/sanity-image';
-import { mapClass, mapProfile, mapProject } from './content.mapper';
-import type { SanityClassDoc, SanityProfileDoc, SanityProjectDoc } from '../models/sanity.models';
+import { mapClass, mapProject } from './content.mapper';
+import type { SanityClassDoc, SanityProjectDoc } from '../models/sanity.models';
 
 describe('content.mapper', () => {
   afterEach(() => {
@@ -97,55 +97,5 @@ describe('content.mapper', () => {
       supportMaterialUrl: '  https://ext.dev/doc ',
     });
     expect(lesson.supportMaterialUrl).toBe('https://ext.dev/doc');
-  });
-
-  const baseProfile: SanityProfileDoc = {
-    name: 'Nome',
-    title: 'Título',
-    tagline: 'Tag',
-    philosophy: 'Texto',
-  };
-
-  it('mapProfile applies defaults', () => {
-    setSanityImageUrlOverride(() => null);
-    const profile = mapProfile(baseProfile);
-    expect(profile.photoUrl).toContain('unsplash');
-    expect(profile.areas).toEqual([]);
-    expect(profile.timeline).toEqual([]);
-    expect(profile.social.email).toBe('');
-  });
-
-  it('mapProfile maps nested fields', () => {
-    setSanityImageUrlOverride(() => 'https://photo.jpg');
-    const profile = mapProfile({
-      ...baseProfile,
-      photo: { asset: { _ref: 'p' } },
-      areas: [{ key: 'a1', title: 'Área', description: 'Desc' }],
-      timeline: [{ year: '2020', title: 'T', institution: 'I', description: 'D' }],
-      social: { email: 'a@b.com', linkedin: 'https://li' },
-    });
-    expect(profile.photoUrl).toBe('https://photo.jpg');
-    expect(profile.areas[0].icon).toBe('✦');
-    expect(profile.social.email).toBe('a@b.com');
-  });
-
-  it('mapProfile maps optional social links', () => {
-    setSanityImageUrlOverride(() => null);
-    const profile = mapProfile({
-      ...baseProfile,
-      social: { email: '', instagram: '@prof', youtube: 'https://yt', whatsapp: '11999' },
-    });
-    expect(profile.social.instagram).toBe('@prof');
-    expect(profile.social.youtube).toBe('https://yt');
-    expect(profile.social.whatsapp).toBe('11999');
-  });
-
-  it('mapProfile uses custom area icon when provided', () => {
-    setSanityImageUrlOverride(() => null);
-    const profile = mapProfile({
-      ...baseProfile,
-      areas: [{ key: 'a1', icon: '⭐️', title: 'Área', description: 'Desc' }],
-    });
-    expect(profile.areas[0].icon).toBe('⭐️');
   });
 });
