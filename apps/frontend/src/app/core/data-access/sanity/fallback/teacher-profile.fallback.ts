@@ -3,7 +3,7 @@ import { TeacherProfile } from '@portifolocris/shared';
 export const FALLBACK_TEACHER_PROFILE: TeacherProfile = {
   name: 'Cristiane Soares',
   title: 'Professora Cristiane Soares',
-  tagline: 'Pedagoga e neuropsicopedagoga · Sumaré, SP',
+  tagline: 'Pedagoga e neuropsicopedagoga · Sumaré, SP - Brasil',
   photoUrl:
     'https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=800&q=80',
   philosophy:

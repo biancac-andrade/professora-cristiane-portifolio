@@ -86,7 +86,7 @@ Alias TypeScript: `@app/*` → `src/app/*`.
 ### Sanity Studio (`apps/studio`)
 
 ```text
-schemas/          # teacherProfile, pedagogicalProject, recordedClass
+schemas/          # pedagogicalProject, recordedClass
 structure/        # desk-structure (menu do Studio)
 sanity.config.ts
 sanity.cli.ts
@@ -94,9 +94,10 @@ sanity.cli.ts
 
 Schemas principais:
 
-- `teacherProfile` — perfil da professora
-- `pedagogicalProject` — projetos com galeria e BNCC
-- `recordedClass` — videoaulas, PDF/Word, URL externa de material
+- `pedagogicalProject` — Projetos com Crianças (galeria, BNCC)
+- `recordedClass` — VideosAulas (PDF/Word, URL externa de material)
+
+Home e Sobre não usam Sanity; textos em `assets/copy` e fallbacks locais.
 
 Project ID de produção: `v0j1qeg6`, dataset: `production` (espelhado em `environment.ts` do frontend).
 

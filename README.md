@@ -122,9 +122,8 @@ Faça login com a conta Sanity do projeto.
 
 1. Rode o Studio (`npm run dev:studio`) ou use o projeto hospedado no Sanity (se `sanity deploy` foi configurado).
 2. Edite documentos:
-   - **Perfil da professora** (`teacherProfile`)
-   - **Projetos pedagógicos** (`pedagogicalProject`) — slug usado na URL `/projetos/:slug`
-   - **Aulas gravadas** (`recordedClass`) — YouTube ID, PDF anexo ou URL de material
+   - **Projetos com Crianças** (`pedagogicalProject`) — slug usado na URL `/projetos/:slug`
+   - **VideosAulas** (`recordedClass`) — YouTube ID, PDF anexo ou URL de material
 3. Clique em **Publish** em cada documento.
 4. Atualize o site no navegador; o `ContentService` busca dados novos via GROQ (CDN).
 
@@ -209,6 +208,7 @@ Conteúdo vindo do **Sanity** (perfil, projetos, aulas) permanece no idioma publ
 | `/projetos` | Lista de projetos |
 | `/projetos/:slug` | Detalhe do projeto |
 | `/aulas` | Videoaulas e materiais |
+| `/contato` | E-mail e LinkedIn (copiar) |
 
 ---
 
