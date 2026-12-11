@@ -135,7 +135,7 @@ Com `.env` configurado e token válido:
 npm run seed:sanity
 ```
 
-O script envia perfil, projetos e aulas baseados nos fallbacks e sobe imagens quando possível.
+O script envia projetos e aulas baseados nos fallbacks e sobe imagens quando possível.
 
 ---
 
@@ -197,7 +197,7 @@ Textos fixos da interface ficam em JSON:
 
 O header tem botões **PT** e **EN**. A escolha é salva em `localStorage` (`portifolio-locale`). No template use o pipe `copy`, por exemplo: `{{ 'nav.about' | copy }}`.
 
-Conteúdo vindo do **Sanity** (perfil, projetos, aulas) permanece no idioma publicado no CMS; para bilíngue completo no conteúdo, será preciso campos ou documentos separados no Studio.
+Conteúdo vindo do **Sanity** (projetos e aulas) permanece no idioma publicado no CMS; para bilíngue completo no conteúdo, será preciso campos ou documentos separados no Studio. Textos de home e sobre vêm dos JSON de cópia e dos fallbacks locais.
 
 ## Rotas do site
 

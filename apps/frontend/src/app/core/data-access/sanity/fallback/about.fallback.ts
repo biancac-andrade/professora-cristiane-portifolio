@@ -1,13 +1,6 @@
-import { TeacherProfile } from '@portifolocris/shared';
+import type { AboutPageContent } from '@portifolocris/shared';
 
-export const FALLBACK_TEACHER_PROFILE: TeacherProfile = {
-  name: 'Cristiane Soares',
-  title: 'Professora Cristiane Soares',
-  tagline: 'Pedagoga e neuropsicopedagoga · Sumaré, SP - Brasil',
-  photoUrl:
-    'https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=800&q=80',
-  philosophy:
-    'Carreira desenvolvida na área de Pedagogia, com experiência em regência de aulas, coordenação de ensino, monitoria e docência, orientação de alunos e famílias, atividades interdisciplinares e projetos pedagógicos alinhados à BNCC. Atuo com foco na qualidade dos processos de ensino e aprendizagem, no desenvolvimento humano e na diversidade — com formação em neuropsicopedagogia para compreender o lado comportamental e as necessidades de aprendizagem de cada pessoa.',
+export const FALLBACK_ABOUT_CONTENT: AboutPageContent = {
   areas: [
     {
       id: 'regencia',
@@ -50,8 +43,7 @@ export const FALLBACK_TEACHER_PROFILE: TeacherProfile = {
       year: '2016 — 2023',
       title: 'Professora I',
       institution: 'Prefeitura Municipal de Sumaré',
-      description:
-        'Regência de aulas e prática docente na rede pública municipal.',
+      description: 'Regência de aulas e prática docente na rede pública municipal.',
     },
     {
       year: '2015 — 2023',
@@ -80,8 +72,4 @@ export const FALLBACK_TEACHER_PROFILE: TeacherProfile = {
         'Destaques: BNCC na Educação Infantil; BNCC e Gestão Escolar; V Simpósio de Educação Especial e Inclusiva; Primeiros Socorros (Lei Lucas nº 13.722/18).',
     },
   ],
-  social: {
-    linkedin: 'https://www.linkedin.com/in/cristiane-soares-b29a641a3/',
-    email: 'crissoantos@gmail.com',
-  },
 };

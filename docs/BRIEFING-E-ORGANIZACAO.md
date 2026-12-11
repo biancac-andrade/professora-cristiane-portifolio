@@ -48,7 +48,7 @@ portifolocris/
 │   ├── frontend/                 # Site público — Angular 19 (standalone, signals, @if/@for)
 │   └── studio/                   # Sanity Studio — edição de conteúdo (React)
 ├── packages/
-│   └── shared/                   # Tipos TypeScript compartilhados (TeacherProfile, Project, Class…)
+│   └── shared/                   # Tipos TypeScript compartilhados (AboutPage, Project, Class…)
 ├── scripts/
 │   └── sanity/seed-sanity.ts     # Popula Sanity com dados dos fallbacks + imagens
 ├── docs/                         # Briefing, identidade, referências
@@ -103,7 +103,7 @@ Project ID de produção: `v0j1qeg6`, dataset: `production` (espelhado em `envir
 
 ### Pacote compartilhado (`packages/shared`)
 
-`src/models/` — tipos por domínio (`pedagogical-project`, `recorded-class`, `teacher-profile`), reexportados em `src/index.ts`.
+`src/models/` — tipos por domínio (`pedagogical-project`, `recorded-class`, `about-page`), reexportados em `src/index.ts`.
 
 ---
 

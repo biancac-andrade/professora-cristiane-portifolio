@@ -69,37 +69,6 @@ async function uploadCover(slug: string, primaryUrl: string, galleryUrls: string
   throw new Error(`Não foi possível enviar imagem de capa para "${slug}".`);
 }
 
-async function seedProfile() {
-  const photoAsset = await uploadImageFromUrl(FALLBACK_TEACHER_PROFILE.photoUrl);
-  if (!photoAsset) {
-    throw new Error('Não foi possível enviar a foto do perfil.');
-  }
-  await client.createOrReplace({
-    _id: 'teacherProfile',
-    _type: 'teacherProfile',
-    name: FALLBACK_TEACHER_PROFILE.name,
-    title: FALLBACK_TEACHER_PROFILE.title,
-    tagline: FALLBACK_TEACHER_PROFILE.tagline,
-    philosophy: FALLBACK_TEACHER_PROFILE.philosophy,
-    photo: {
-      _type: 'image',
-      asset: { _type: 'reference', _ref: photoAsset._id },
-    },
-    areas: FALLBACK_TEACHER_PROFILE.areas.map((area) => ({
-      _key: area.id,
-      key: area.id,
-      icon: area.icon,
-      title: area.title,
-      description: area.description,
-    })),
-    timeline: FALLBACK_TEACHER_PROFILE.timeline.map((entry, index) => ({
-      _key: `t-${index}`,
-      ...entry,
-    })),
-    social: FALLBACK_TEACHER_PROFILE.social,
-  });
-}
-
 async function seedProjects() {
   for (const project of FALLBACK_PROJECTS) {
     console.log(`  → ${project.slug}`);
@@ -152,8 +121,6 @@ async function seedClasses() {
 }
 
 async function main() {
-  console.log('Importando perfil…');
-  await seedProfile();
   console.log('Importando projetos…');
   await seedProjects();
   console.log('Importando videoaulas…');

@@ -4,10 +4,5 @@
     "outDir": "./out-tsc/spec",
     "types": ["jasmine"]
   },
-  "include": ["src/**/*.spec.ts", "src/app/testing/**/*.ts", "src/**/*.d.ts"],
-  "exclude": [
-    "src/app/core/data-access/sanity/content.mapper.spec.ts",
-    "src/app/core/data-access/sanity/content.service.spec.ts",
-    "src/app/core/data-access/sanity/sanity.client.spec.ts"
-  ]
+  "include": ["src/**/*.spec.ts", "src/app/testing/**/*.ts", "src/**/*.d.ts"]
 }

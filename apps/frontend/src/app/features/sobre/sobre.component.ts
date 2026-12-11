@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { FALLBACK_TEACHER_PROFILE } from '@app/core/data-access/sanity/fallback/teacher-profile.fallback';
+import { FALLBACK_ABOUT_CONTENT } from '@app/core/data-access/sanity/fallback/about.fallback';
 import { CopyPipe } from '@app/core/i18n/pipes/copy.pipe';
 import { PageIntroComponent } from '@app/shared/ui/page-intro/page-intro.component';
 
@@ -11,5 +11,5 @@ import { PageIntroComponent } from '@app/shared/ui/page-intro/page-intro.compone
   styleUrl: './sobre.component.scss',
 })
 export class SobreComponent {
-  readonly profile = FALLBACK_TEACHER_PROFILE;
+  readonly about = FALLBACK_ABOUT_CONTENT;
 }

@@ -1,4 +1,3 @@
-import { signal } from '@angular/core';
 import type { PedagogicalProject, RecordedClass } from '@portifolocris/shared';
 import { of } from 'rxjs';
 import { FALLBACK_CLASSES } from '@app/core/data-access/sanity/fallback/classes.fallback';
@@ -28,13 +27,3 @@ export function createContentServiceMock(
       ),
   };
 }
-
-export function routerEventsStub() {
-  return {
-    events: of(),
-    url: '/',
-    parseUrl: () => ({ fragment: null }),
-  };
-}
-
-export { signal };

@@ -1,9 +1,9 @@
-import * as sanityClient from './client/sanity.client';
+import * as sanityClient from '../client/sanity.client';
 import {
   resetSanityImageCache,
   sanityImageUrl,
   setSanityImageUrlOverride,
-} from './image/sanity-image';
+} from './sanity-image';
 
 describe('sanityImageUrl', () => {
   afterEach(() => {
