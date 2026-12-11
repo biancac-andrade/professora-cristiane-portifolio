@@ -1,0 +1,26 @@
+{
+  "name": "portifolocris",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio profissional — Professora Cristiane (monorepo)",
+  "workspaces": [
+    "apps/frontend",
+    "apps/studio",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "npm run start --workspace=@portifolocris/frontend",
+    "dev:frontend": "npm run start --workspace=@portifolocris/frontend",
+    "dev:studio": "npm run dev --workspace=@portifolocris/studio",
+    "seed:sanity": "tsx --env-file=.env scripts/sanity/seed-sanity.ts",
+    "build": "npm run build --workspace=@portifolocris/frontend",
+    "test": "npm run test:ci --workspace=@portifolocris/frontend",
+    "test:ci": "npm run test:ci --workspace=@portifolocris/frontend"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
