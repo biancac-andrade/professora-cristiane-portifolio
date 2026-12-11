@@ -26,7 +26,8 @@ body {
   font-size: var(--font-size-base);
   line-height: 1.6;
   color: var(--color-text-primary);
-  background: var(--color-fresh-paper);
+  background: var(--site-page-background);
+  background-color: var(--color-fresh-paper);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -72,7 +73,7 @@ a {
 }
 
 .section--alt {
-  background: var(--color-blush);
+  background: transparent;
 }
 
 .section__eyebrow {

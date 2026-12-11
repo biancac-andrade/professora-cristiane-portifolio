@@ -25,6 +25,7 @@ export class HeaderComponent {
     { label: this.copy.t('nav.about'), path: '/sobre' },
     { label: this.copy.t('nav.projects'), path: '/projetos' },
     { label: this.copy.t('nav.classes'), path: '/aulas' },
+    { label: this.copy.t('nav.contact'), path: '/contato' },
   ]);
 
   setLocale(locale: AppLocale): void {

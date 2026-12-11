@@ -4,16 +4,50 @@
   left: 0;
   right: 0;
   z-index: 40;
-  background: color-mix(in srgb, var(--color-fresh-paper) 88%, transparent);
+  display: flex;
+  align-items: center;
+  min-height: var(--footer-height);
+  background: color-mix(in srgb, var(--color-fresh-paper) 86%, transparent);
   backdrop-filter: blur(12px);
-  border-top: 1px solid var(--color-border);
-  padding-block: 0.75rem;
+  border-top: 1px solid color-mix(in srgb, var(--palette-teal) 14%, transparent);
+}
+
+.footer__inner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .footer__copy {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
   margin: 0;
-  padding-inline: var(--section-padding-x);
-  font-size: var(--font-size-xs);
+  padding-block: 0.15rem;
+  font-size: 0.8125rem;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   color: var(--color-text-muted);
   text-align: center;
+}
+
+.footer__symbol {
+  font-size: 0.9em;
+  line-height: 1;
+  color: color-mix(in srgb, var(--palette-coral) 70%, var(--color-text-muted));
+}
+
+.footer__year {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.footer__brand {
+  font-family: var(--font-display);
+  font-size: 0.92em;
+  font-weight: 600;
+  color: var(--color-locker-teal);
 }

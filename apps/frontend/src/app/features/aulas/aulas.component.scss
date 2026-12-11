@@ -114,7 +114,8 @@
   width: min(48rem, 100%);
   max-height: min(90vh, 920px);
   overflow: auto;
-  background: var(--color-surface);
+  background: color-mix(in srgb, var(--palette-coral) 14%, var(--color-fresh-paper));
+  border: 1px solid color-mix(in srgb, var(--palette-coral) 22%, transparent);
   border-radius: var(--radius-xl);
   padding: 1rem 1rem 1.25rem;
   box-shadow: var(--shadow-card);
@@ -135,12 +136,17 @@
 .modal__close {
   float: right;
   border: none;
-  background: var(--color-blush);
+  background: color-mix(in srgb, var(--palette-coral) 22%, white);
+  color: var(--palette-coral);
   width: 2rem;
   height: 2rem;
   border-radius: 50%;
   font-size: 1.35rem;
   cursor: pointer;
+
+  &:hover {
+    background: color-mix(in srgb, var(--palette-coral) 32%, white);
+  }
 }
 
 .video-wrap {

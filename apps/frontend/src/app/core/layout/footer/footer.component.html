@@ -1,5 +1,9 @@
 <footer class="footer">
-  <p class="footer__copy">
-    {{ 'footer.rights' | copy: { year: year.toString() } }}
-  </p>
+  <div class="footer__inner container">
+    <p class="footer__copy">
+      <span class="footer__symbol" aria-hidden="true">©</span>
+      <time class="footer__year" [attr.datetime]="yearIso">{{ year }}</time>
+      <span class="footer__brand">{{ 'footer.brand' | copy }}</span>
+    </p>
+  </div>
 </footer>

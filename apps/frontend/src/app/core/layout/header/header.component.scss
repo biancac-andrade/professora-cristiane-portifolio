@@ -99,8 +99,8 @@
 
   &:hover,
   &--active {
-    color: var(--color-locker-teal);
-    background: color-mix(in srgb, var(--palette-teal) 22%, white);
+    color: var(--palette-coral);
+    background: color-mix(in srgb, var(--palette-coral) 16%, white);
   }
 }
 
@@ -131,10 +131,15 @@
   color: var(--color-text-secondary);
   cursor: pointer;
 
+  &:hover {
+    border-color: color-mix(in srgb, var(--palette-coral) 50%, transparent);
+    color: var(--palette-coral);
+  }
+
   &--active {
-    border-color: var(--color-locker-door);
-    background: color-mix(in srgb, var(--palette-teal) 22%, white);
-    color: var(--color-locker-teal);
+    border-color: var(--palette-coral);
+    background: color-mix(in srgb, var(--palette-coral) 14%, white);
+    color: var(--palette-coral);
   }
 }
 
