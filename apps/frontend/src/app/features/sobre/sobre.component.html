@@ -1,11 +1,9 @@
-<app-page-intro [title]="'about.pageTitle' | copy" titleSize="eyebrow">
-  <h2 class="page-intro__subtitle">{{ 'about.subtitle' | copy }}</h2>
-</app-page-intro>
+<app-page-intro [title]="'about.pageTitle' | copy" titleSize="eyebrow" />
 
 <section class="section section--alt">
   <div class="container sobre__body">
     <div class="areas">
-      @for (area of profile().areas; track area.id) {
+      @for (area of profile.areas; track area.id) {
         <article class="areas__card">
           <span class="areas__icon" aria-hidden="true">{{ area.icon }}</span>
           <h3>{{ area.title }}</h3>
@@ -18,7 +16,7 @@
       <h2 class="formation__title" id="formation-title">{{ 'about.formationTitle' | copy }}</h2>
       <p class="formation__lead">{{ 'about.formationLead' | copy }}</p>
       <ol class="timeline">
-        @for (item of profile().timeline; track item.year + item.title) {
+        @for (item of profile.timeline; track item.year + item.title) {
           <li class="timeline__item">
             <div class="timeline__dot" aria-hidden="true"></div>
             <div class="timeline__content">

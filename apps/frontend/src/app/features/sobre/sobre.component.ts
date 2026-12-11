@@ -1,6 +1,4 @@
-import { Component, inject } from '@angular/core';
-import { toSignal } from '@angular/core/rxjs-interop';
-import { ContentService } from '@app/core/data-access/sanity/service/content.service';
+import { Component } from '@angular/core';
 import { FALLBACK_TEACHER_PROFILE } from '@app/core/data-access/sanity/fallback/teacher-profile.fallback';
 import { CopyPipe } from '@app/core/i18n/pipes/copy.pipe';
 import { PageIntroComponent } from '@app/shared/ui/page-intro/page-intro.component';
@@ -13,9 +11,5 @@ import { PageIntroComponent } from '@app/shared/ui/page-intro/page-intro.compone
   styleUrl: './sobre.component.scss',
 })
 export class SobreComponent {
-  private readonly content = inject(ContentService);
-
-  readonly profile = toSignal(this.content.getTeacherProfile(), {
-    initialValue: FALLBACK_TEACHER_PROFILE,
-  });
+  readonly profile = FALLBACK_TEACHER_PROFILE;
 }
